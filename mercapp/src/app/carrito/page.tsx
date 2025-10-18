@@ -18,11 +18,11 @@ export default function CarritoPage() {
 
   const handlePurchase = async () => {
     if (!userData) {
-      showMessage("Debes iniciar sesión para comprar.");
+      showMessage("Debes iniciar sesión para comprar");
       return;
     }
     if (cart.length === 0) {
-      showMessage("El carrito está vacío.");
+      showMessage("El carrito está vacío");
       return;
     }
 
